@@ -1,0 +1,11 @@
+{
+  "version": "1.1",
+  "notes": "Menu 3, 4, 5, 6 aur 7 mein naye sudhar jode gaye hain.",
+  "files": [
+    "menu3_workorder.py",
+    "menu4_oldwork.py",
+    "menu5_bills.py",
+    "menu6_refund.py",
+    "menu7_reports.py"
+  ]
+}
